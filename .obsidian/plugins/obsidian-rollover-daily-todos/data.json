@@ -1,0 +1,8 @@
+{
+  "templateHeading": "## Inbox",
+  "deleteOnComplete": false,
+  "removeEmptyTodos": false,
+  "rolloverChildren": false,
+  "rolloverOnFileCreate": false,
+  "doneStatusMarkers": "xX-"
+}
