@@ -1,4 +1,9 @@
-사용법
+# 사용법
+
+### 설치
+- 일단 위의 code - download zip으로 받아두시고 압축을 풀어주세요!
+- 그리고 [obsidian](https://obsidian.md/download)을 설치하세요
+- 압축 푼 폴더를 obsidian으로 열어주시면 됩니다! 
 
 ### Daily Note 만들기
 - Ctrl + P를 누르거나 맨 왼쪽에 'Open command palette' 클릭해서 Daily notes: Open today's daily note를 누르는게 편할거예요!
