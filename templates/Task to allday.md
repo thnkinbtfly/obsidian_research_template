@@ -1,0 +1,1 @@
+[allDay:: true]
